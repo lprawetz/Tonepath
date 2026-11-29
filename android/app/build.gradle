@@ -93,9 +93,9 @@ android {
 
     compileSdkVersion rootProject.ext.compileSdkVersion
 
-    namespace "com.improlearner"
+    namespace "com.tonepath"
     defaultConfig {
-        applicationId "com.improlearner"
+        applicationId "com.tonepath"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
